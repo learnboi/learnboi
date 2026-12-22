@@ -83,44 +83,6 @@
 
 ---
 
-### 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=learnboi&show_icons=true&theme=tokyonight&include_all_commits=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=learnboi&layout=compact&langs_count=8&theme=tokyonight"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.demolab.com/?user=learnboi&theme=tokyonight" alt="GitHub Streak"/>
-
-</div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=learnboi&theme=tokyonight&no-frame=true&margin-w=4"/>
-
-</div>
-
----
-
-### 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=learnboi&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
 ### 🤝 Connect With Me
 
 <div align="center">
